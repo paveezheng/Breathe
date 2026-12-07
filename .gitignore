@@ -1,0 +1,8 @@
+# Compiled binaries
+/breathe
+*.exe
+*.out
+*.test
+
+# OS files
+.DS_Store
